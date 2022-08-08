@@ -4,7 +4,7 @@ This project mainly focuses on detection of different type of defects on metal s
 
 ## Dataset
 
-* 1. The dataset GC10-DET is collected from upcoming paper " Deep Metallic Surface Defect Detection: the New Benchmark and Detection Network" . The images of 10 common Metallic Surface defects were collected, and their box level ground-truth were labeled. The dataset includes 3570 gray-scale images.
+**The dataset GC10-DET is collected from upcoming paper " Deep Metallic Surface Defect Detection: the New Benchmark and Detection Network" . The images of 10 common Metallic Surface defects were collected, and their box level ground-truth were labeled. The dataset includes 3570 gray-scale images.**
 
 * Punching: In the production line of the strip, the steel strip needs to be punched according to the product specifications; mechanical failure may lead to unwanted punching, resulting in punching defects.
 * Welding line: When the strip is changed, it is necessary to weld the two coils of the strip, and the weld line is produced. Strictly speaking, this is not a defect, but it needs to be automatically detected and tracked to be circumvented in subsequent cuts.
